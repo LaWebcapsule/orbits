@@ -81,7 +81,7 @@ export class TestCodeAction extends Action {
                 runInBand: true,
                 preset: 'ts-jest',
                 testEnvironment: 'node',
-                testPathPattern: [filename + '.spec.ts'],
+                testPathPatterns: [filename + '.spec.ts'],
                 silent: true,
                 json: true,
             };

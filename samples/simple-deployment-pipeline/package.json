@@ -13,7 +13,7 @@
         "@aws-sdk/client-cloudfront": "^3.864.0",
         "@orbi-ts/core": "latest",
         "@orbi-ts/fuel": "latest",
-        "aws-cdk-lib": "^2.278.0"
+        "aws-cdk-lib": "^2.279.0"
     },
     "devDependencies": {
         "@eslint/js": "^9.33.0",
@@ -21,11 +21,11 @@
         "@types/jest": "^30.0.0",
         "eslint": "^9.33.0",
         "globals": "^16.3.0",
-        "jest": "^29.7.0",
+        "jest": "^30.5.2",
         "jiti": "^2.5.1",
         "prettier": "^3.6.2",
         "strip-ansi": "^7.1.0",
-        "ts-jest": "^29.4.9",
+        "ts-jest": "^29.4.15",
         "ts-node": "^10.9.2",
         "tsx": "^4.19.4",
         "typescript": "5.8.3",
@@ -37,6 +37,8 @@
         "brace-expansion@<1.1.21": "1.1.21",
         "brace-expansion@>=2.0.0 <2.1.7": "2.1.7",
         "brace-expansion@>=4.0.0 <5.0.12": "5.0.12",
-        "minimatch@>=7.0.0 <11.0.8": "^11.0.8"
+        "minimatch@>=7.0.0 <11.0.8": "^11.0.8",
+        "protobufjs@>=7.0.0 <7.6.6": "^7.6.6",
+        "glob@>=9.0.0 <14.0.6": "^14.0.6"
     }
 }
