@@ -52,9 +52,11 @@
     "uuid@<14.0.0": "^14.0.0",
     "postcss-selector-parser@<7.1.6": "^7.1.7",
     "tinypool@<2.1.2": "^2.2.0",
-    "websocket-driver@<0.8.1": "^0.8.1"
+    "websocket-driver@<0.8.1": "^0.8.1",
+    "dompurify@<3.5.0": "^3.5.0",
+    "css-what@<8.1.0": "^8.1.0"
   },
   "engines": {
-    "node": ">=18.0"
+    "node": ">=20.19"
   }
 }

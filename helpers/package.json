@@ -34,7 +34,6 @@
         "prettier": "catalog:",
         "prettier-plugin-organize-imports": "catalog:",
         "ts-node": "catalog:",
-        "ts-node-dev": "catalog:",
         "tslib": "catalog:",
         "typescript": "catalog:"
     },
