@@ -20,7 +20,7 @@ ActionRuntime.activeRuntime.bootstrapPath = path.join(
 
 jasmine.DEFAULT_TIMEOUT_INTERVAL = 2147483647;
 
-ActionRuntime.activeRuntime.ActionModel.remove({}).then(() => {
+ActionRuntime.activeRuntime.ActionModel.deleteMany({}).then(() => {
     console.log('launching the tests');
     j.execute();
 });

@@ -20,5 +20,5 @@ describe('Test action', () => {
         expect(testAction.result.z).toEqual(10);
     });
 
-    afterAll(() => testAction.dbDoc.remove());
+    afterAll(() => testAction.dbDoc.deleteOne());
 });

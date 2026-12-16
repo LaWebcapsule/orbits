@@ -1,4 +1,4 @@
-import { FilterQuery } from 'mongoose';
+import { QueryFilter } from 'mongoose';
 import { Action } from './action-manager.js';
 import { ActionError } from './error/error.js';
 import { errorCodes } from './error/errorcodes.js';
@@ -87,7 +87,7 @@ export class ActionCron {
                     },
                 },
             ],
-        } as FilterQuery<ActionSchemaInterface>;
+        } as QueryFilter<ActionSchemaInterface>;
 
         if (this.filter) query.filter = this.filter;
 

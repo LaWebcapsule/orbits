@@ -21,6 +21,8 @@ export interface ActionSchemaInterface<
     TResult = any,
 >
     extends mongoose.Document {
+    // `id` virtual is no longer declared on mongoose.Document since mongoose 9
+    id: string;
     state: ActionState;
     stateUpdatedAt: Date;
     argument: TArgument;
@@ -141,6 +143,8 @@ export const actionSchema = new mongoose.Schema(
     {
         timestamps: true,
         minimize: false,
+        // keep mongoose 6 behaviour: strip filter paths not in the schema
+        strictQuery: true,
     }
 );
 
@@ -155,7 +159,7 @@ actionSchema.index(
     }
 );
 
-actionSchema.pre('save', function (this: any, next) {
+actionSchema.pre('save', function (this: any) {
     if (this.isModified('state') || this.isNew) {
         this.stateUpdatedAt = new Date();
     }
@@ -172,7 +176,6 @@ actionSchema.pre('save', function (this: any, next) {
         // first launch
         this.cronActivity.nextActivity = new Date();
     }
-    next();
 });
 
 actionSchema.method(
