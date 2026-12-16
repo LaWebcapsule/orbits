@@ -60,6 +60,6 @@ describe('Test action defined in workflow', () => {
             expect(dbDoc.result).toEqual({ x: 1 });
         }));
 
-    afterAll(() => testAction.dbDoc.remove());
+    afterAll(() => testAction.dbDoc.deleteOne());
 });
  */

@@ -34,7 +34,7 @@ j.loadConfig({
     spec_files: specFiles.map((file) => path.join(relativePath, file)),
 });
 
-ActionRuntime.activeRuntime.ActionModel.remove({}).then(() => {
+ActionRuntime.activeRuntime.ActionModel.deleteMany({}).then(() => {
     console.log('launching the tests');
     j.execute();
 });

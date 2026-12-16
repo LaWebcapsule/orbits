@@ -23,5 +23,5 @@ describe('Test action', () => {
             }
         ));
 
-    afterAll(() => testAction.dbDoc.remove());
+    afterAll(() => testAction.dbDoc.deleteOne());
 });
