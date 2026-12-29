@@ -56,7 +56,7 @@ function testAWorkflow(
 
     it('should have launched sub-actions', () =>
         w.runtime.ActionModel.find({
-            workflowId: w.dbDoc._id,
+            workflowId: w.dbDoc._id.toString(),
         }).then((actions) => {
             expect(actions.length).toEqual(opts.numberOfChildActions);
             actions.map((a) => {

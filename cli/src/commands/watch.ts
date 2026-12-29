@@ -44,7 +44,7 @@ const viewLogs = async (cliInstanceUUID: string, viewer: ActionsViewer) => {
     };
     const logs = await CRUD.listLogs(filters, { expiresAt: 1 });
     if (logs.length) {
-        lastLogId = logs[logs.length - 1]?._id;
+        lastLogId = logs[logs.length - 1]?._id?.toString();
         viewer.setLogs(logs);
         viewer.refresh();
     }

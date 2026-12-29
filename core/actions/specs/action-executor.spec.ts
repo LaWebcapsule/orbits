@@ -27,5 +27,5 @@ describe('Test executor with docker', () => {
             }
         ));
 
-    afterAll(() => testAction.dbDoc.remove());
+    afterAll(() => testAction.dbDoc.deleteOne());
 });

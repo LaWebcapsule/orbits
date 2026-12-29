@@ -52,6 +52,8 @@ export const agentSchema = new mongoose.Schema(
     {
         timestamps: true,
         minimize: false,
+        // keep mongoose 6 behaviour: strip filter paths not in the schema
+        strictQuery: true,
     }
 );
 

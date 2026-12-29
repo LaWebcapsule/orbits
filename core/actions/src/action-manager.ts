@@ -784,7 +784,7 @@ export class Action {
     }
 
     private destroy() {
-        return this.dbDoc.remove();
+        return this.dbDoc.deleteOne();
     }
 
     activityLogs(options: any): any[] | Promise<any[]> {
